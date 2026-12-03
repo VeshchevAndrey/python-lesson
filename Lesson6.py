@@ -145,6 +145,12 @@ print("лапа —", string.count("лапа"))
 number = int(input("Введи число, а я подсчитаю в нём количество нулей! "))
 print("В твоём числе", str(number).count("0"), "нулей!")
 
+email = "teacher_aiveshchev@gmail.com"
+# str.startswith() — определяет, начинается ли строка с указанной подстроки.
+print("Твоя почта начинается с teacher? —", email.startswith("teacher"))
+# str.endswith() — определяет, заканчивается ли строка указанной подстрокой.
+print("Твоя почта заканчивается на .com? —", email.endswith(".com"))
+
 string = "cat and dog"
 # Срезы строк
 my_cat = string[0] + string[1] + string[2]  # срез строки с указанием конкретных индексов
